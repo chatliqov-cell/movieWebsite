@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+body {
+  margin: 0;
+}
+
+.movie_catalog {
+  background-color: #1a1d29;
+}
+
+.largeImg {
+  width: 240px;
+  height: 361px;
+}
+
+.catalog_name {
+  max-width: 1280px;
+  margin: auto;
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-family: "Work Sans", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+
+.catalogs {
+  max-width: 1280px;
+  display: flex;
+  gap: 20px;
+  margin: auto;
+  padding-bottom: 56px;
+}
+.catalogs img:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: 1s;
+}
+/* footer section's code starts here */
+.footer {
+  background: #090b13;
+  padding-top: 55px;
+  color: white;
+  text-align: center;
+  font-family: Lato,sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0%;
+}
+
+.foooter_links a {
+  color: white;
+  text-decoration: none;
+}
+
+.foooter_links {
+  margin-top: 37px;
+  margin-bottom: 36px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer_info {
+  max-width: 440px;
+  margin: auto;
+  margin-bottom: 41px;
+}
+.footer_copyright {
+  margin-bottom: 0;
+  padding-bottom: 26px;
+}
